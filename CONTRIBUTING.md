@@ -4,7 +4,7 @@ Thank you for your interest in contributing to **xingkong**!
 
 ## Design Principles
 
-- **Zero runtime dependencies:** Keep core functionality built exclusively on the Python 3.9+ standard library.
+- **Zero runtime dependencies:** Keep core functionality built exclusively on the Python 3.10+ standard library.
 - **Safe by default:** Destructive or filesystem-mutating commands (such as `tidy`) must preview changes in dry-run mode unless explicitly confirmed with `--apply`, and must avoid silent overwrites.
 - **Cross-platform:** Use `pathlib.Path` and ensure tests pass on Windows, macOS, and Linux.
 

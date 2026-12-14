@@ -1,7 +1,7 @@
 # xingkong (星空)
 
 [![CI](https://github.com/af2024128-lab/xingkong/actions/workflows/ci.yml/badge.svg)](https://github.com/af2024128-lab/xingkong/actions/workflows/ci.yml)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A lightweight, **zero-dependency** Python CLI toolkit and library for workspace inspection, exact SHA-256 duplicate file detection, and safe, reversible batch file organization.
@@ -16,7 +16,7 @@ A lightweight, **zero-dependency** Python CLI toolkit and library for workspace 
 - **`xingkong stats`** — Analyze file counts, disk usage, binary vs. text files, line counts by extension, and top largest files. Exports to **plain text**, **Markdown**, or **JSON**.
 - **`xingkong dedup`** — Fast two-pass duplicate finder (exact byte-size grouping followed by streaming 64 KB SHA-256 verification) to measure reclaimable space with zero false positives.
 - **`xingkong tidy` & `xingkong rollback`** — Organize cluttered directories by **category**, **extension**, or **modification date (`YYYY-MM`)**. Runs in **safe dry-run mode by default**, automatically resolves filename collisions, and writes a JSON manifest so any `--apply` run can be cleanly undone via `xingkong rollback`.
-- **Zero runtime dependencies** — Built exclusively on the Python 3.9+ standard library; works identically on Windows, macOS, and Linux.
+- **Zero runtime dependencies** — Built exclusively on the Python 3.10+ standard library; works identically on Windows, macOS, and Linux.
 
 ---
 
@@ -98,7 +98,7 @@ for group in find_duplicates(root):
 
 ```text
 xingkong/
-├── .github/workflows/ci.yml   # GitHub Actions matrix CI (Python 3.9–3.12)
+├── .github/workflows/ci.yml   # GitHub Actions matrix CI (Python 3.10–3.13)
 ├── src/xingkong/
 │   ├── __init__.py            # Public API exports
 │   ├── __main__.py            # `python -m xingkong` entry point
